@@ -22,7 +22,8 @@ Cybersecurity student focused on defensive security and entry-level SOC / securi
 Home network used for packet capture and scan practice: identifying devices, investigating unknown hosts, and interpreting captures.
 
 ## Projects
-- [`claude-skills/`](claude-skills) — three custom Claude skills forming a spec → build → review loop for producing verifiable deliverables.
+- [`Skillset/community-skills/`](Skillset/community-skills/README.md) — two popular community skill selections, with sources and installation instructions.
+- [`claude-skills/`](Skillset/Skills-Updated/claude-skills) — three custom Claude skills forming a spec → build → review loop for producing verifiable deliverables.
   - `spec` — turns a rough idea into a checkable spec with a Definition of Done
   - `build` — builds exactly what the spec says, nothing more
   - `review` — grades the build item by item, pass/fail with evidence
